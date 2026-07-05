@@ -1,0 +1,33 @@
+[package]
+name = "relay-daemon"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Relay background service for macOS"
+
+[lib]
+name = "relay_daemon"
+path = "src/lib.rs"
+
+[[bin]]
+name = "relay-daemon"
+path = "src/main.rs"
+
+[dependencies]
+relay-core = { path = "../relay-core" }
+relay-protocol = { path = "../relay-protocol" }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+clap = { workspace = true }
+anyhow = { workspace = true }
+axum = { workspace = true }
+base64 = { workspace = true }
+futures-util = { workspace = true }
+portable-pty = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+
+[dev-dependencies]
+tokio-tungstenite = "0.26"

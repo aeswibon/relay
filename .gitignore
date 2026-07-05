@@ -1,0 +1,10 @@
+/target
+**/.DS_Store
+*.swp
+*.swo
+.env
+.env.*
+apps/ios/**/DerivedData
+apps/ios/**/xcuserdata
+apps/ios/**/.build
+*.xcodeproj/project.xcworkspace/xcuserdata
